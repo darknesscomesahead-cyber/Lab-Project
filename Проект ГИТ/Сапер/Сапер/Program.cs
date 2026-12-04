@@ -18,6 +18,20 @@ class Minesweeper
 
     static void PlaceMines()
     {
+        Random random = new Random();
+        int placedMines = 0;
+
+        while (placedMines < MinesCount)
+        {
+            int x = random.Next(Size);
+            int y = random.Next(Size);
+
+            if (field[x, y] != '*')
+            {
+                field[x, y] = '*';
+                placedMines++;
+            }
+        }
     }
 
     static void CalculateNumbers()
