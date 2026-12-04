@@ -3,22 +3,30 @@ using System;
 
 class Minesweeper
 {
+    // Размер игрового поля и количество мин
     const int Size = 10;
     const int MinesCount = 10;
 
+    // Массив для хранения содержимого клеток
     static char[,] field = new char[Size, Size];
+
+    // Массив для хранения состояния открытых клеток
     static bool[,] revealed = new bool[Size, Size];
 
+    // Генератор случайных чисел
     static Random random = new Random();
 
     static void Main()
     {
+        // Подготовка игрового поля
         InitializeField();
         PlaceMines();
         CalculateNumbers();
 
+        // Количество открытых безопасных клеток
         int opened = 0;
 
+        // Основной игровой цикл
         while (true)
         {
             Console.Clear();
@@ -26,6 +34,7 @@ class Minesweeper
 
             Console.WriteLine("\nВведите координаты клетки:");
 
+            // Ввод номера строки
             Console.Write("Строка: ");
 
             if (!int.TryParse(Console.ReadLine(), out int row))
@@ -35,6 +44,7 @@ class Minesweeper
                 continue;
             }
 
+            // Ввод номера столбца
             Console.Write("Столбец: ");
 
             if (!int.TryParse(Console.ReadLine(), out int col))
@@ -44,9 +54,11 @@ class Minesweeper
                 continue;
             }
 
+            // Перевод координат в индексы массива
             row--;
             col--;
 
+            // Проверка выхода координат за границы поля
             if (row < 0 || row >= Size || col < 0 || col >= Size)
             {
                 Console.WriteLine("Неверные координаты!");
@@ -54,6 +66,7 @@ class Minesweeper
                 continue;
             }
 
+            // Проверка, не открыта ли клетка ранее
             if (revealed[row, col])
             {
                 Console.WriteLine("Эта клетка уже открыта!");
@@ -61,8 +74,10 @@ class Minesweeper
                 continue;
             }
 
+            // Открытие выбранной клетки
             revealed[row, col] = true;
 
+            // Проверка наличия мины
             if (field[row, col] == '*')
             {
                 Console.Clear();
@@ -71,8 +86,10 @@ class Minesweeper
                 break;
             }
 
+            // Увеличение количества открытых клеток
             opened++;
 
+            // Проверка условия победы
             if (opened == Size * Size - MinesCount)
             {
                 Console.Clear();
@@ -85,6 +102,7 @@ class Minesweeper
         Console.ReadKey();
     }
 
+    // Заполнение игрового поля пустыми клетками
     static void InitializeField()
     {
         for (int i = 0; i < Size; i++)
@@ -92,15 +110,18 @@ class Minesweeper
                 field[i, j] = '0';
     }
 
+    // Случайное размещение мин на игровом поле
     static void PlaceMines()
     {
         int placedMines = 0;
 
+        // Продолжаем размещение, пока не установим все мины
         while (placedMines < MinesCount)
         {
             int x = random.Next(Size);
             int y = random.Next(Size);
 
+            // Проверяем, свободна ли выбранная клетка
             if (field[x, y] != '*')
             {
                 field[x, y] = '*';
@@ -109,17 +130,20 @@ class Minesweeper
         }
     }
 
+    // Подсчёт количества мин вокруг каждой клетки
     static void CalculateNumbers()
     {
         for (int i = 0; i < Size; i++)
         {
             for (int j = 0; j < Size; j++)
             {
+                // Пропускаем клетки с минами
                 if (field[i, j] == '*')
                     continue;
 
                 int count = 0;
 
+                // Проверяем восемь соседних клеток
                 for (int dx = -1; dx <= 1; dx++)
                 {
                     for (int dy = -1; dy <= 1; dy++)
@@ -127,6 +151,7 @@ class Minesweeper
                         int x = i + dx;
                         int y = j + dy;
 
+                        // Проверяем границы поля и наличие мины
                         if (x >= 0 && x < Size &&
                             y >= 0 && y < Size &&
                             field[x, y] == '*')
@@ -136,13 +161,17 @@ class Minesweeper
                     }
                 }
 
+                // Преобразуем количество мин в символ
                 field[i, j] = (char)('0' + count);
             }
         }
     }
 
+    // Вывод игрового поля в консоль
+    // showAll позволяет показать все клетки, включая мины
     static void PrintField(bool showAll = false)
     {
+        // Вывод номеров столбцов
         Console.Write("   ");
 
         for (int j = 0; j < Size; j++)
@@ -150,12 +179,14 @@ class Minesweeper
 
         Console.WriteLine();
 
+        // Вывод содержимого игрового поля
         for (int i = 0; i < Size; i++)
         {
             Console.Write($"{i + 1,3}");
 
             for (int j = 0; j < Size; j++)
             {
+                // Показываем открытую клетку или всё поле
                 if (revealed[i, j] || showAll)
                     Console.Write($"{field[i, j],3}");
                 else
