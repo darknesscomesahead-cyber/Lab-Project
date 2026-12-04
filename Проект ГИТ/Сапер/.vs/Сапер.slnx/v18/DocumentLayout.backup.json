@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "I:\\c#\\\u041A\u043E\u043D\u0442\u0440\u043E\u043B\u044C\u043D\u0430\u044F \u0441\u0432\u044F\u0437\u043D\u044B\u0435 \u0441\u043F\u0438\u0441\u043A\u0438 \u0437\u0435\u043B\u0451\u043D\u044B\u0439 (4)\\Lab-Project\\\u041F\u0440\u043E\u0435\u043A\u0442 \u0413\u0418\u0422\\\u0421\u0430\u043F\u0435\u0440\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1C0DBB5A-08A2-40FC-9692-A229390D87A5}|\u0421\u0430\u043F\u0435\u0440\\\u0421\u0430\u043F\u0435\u0440.csproj|i:\\c#\\\u043A\u043E\u043D\u0442\u0440\u043E\u043B\u044C\u043D\u0430\u044F \u0441\u0432\u044F\u0437\u043D\u044B\u0435 \u0441\u043F\u0438\u0441\u043A\u0438 \u0437\u0435\u043B\u0451\u043D\u044B\u0439 (4)\\lab-project\\\u043F\u0440\u043E\u0435\u043A\u0442 \u0433\u0438\u0442\\\u0441\u0430\u043F\u0435\u0440\\\u0441\u0430\u043F\u0435\u0440\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1C0DBB5A-08A2-40FC-9692-A229390D87A5}|\u0421\u0430\u043F\u0435\u0440\\\u0421\u0430\u043F\u0435\u0440.csproj|solutionrelative:\u0441\u0430\u043F\u0435\u0440\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "I:\\c#\\\u041A\u043E\u043D\u0442\u0440\u043E\u043B\u044C\u043D\u0430\u044F \u0441\u0432\u044F\u0437\u043D\u044B\u0435 \u0441\u043F\u0438\u0441\u043A\u0438 \u0437\u0435\u043B\u0451\u043D\u044B\u0439 (4)\\Lab-Project\\\u041F\u0440\u043E\u0435\u043A\u0442 \u0413\u0418\u0422\\\u0421\u0430\u043F\u0435\u0440\\\u0421\u0430\u043F\u0435\u0440\\Program.cs",
+              "RelativeDocumentMoniker": "\u0421\u0430\u043F\u0435\u0440\\Program.cs",
+              "ToolTip": "I:\\c#\\\u041A\u043E\u043D\u0442\u0440\u043E\u043B\u044C\u043D\u0430\u044F \u0441\u0432\u044F\u0437\u043D\u044B\u0435 \u0441\u043F\u0438\u0441\u043A\u0438 \u0437\u0435\u043B\u0451\u043D\u044B\u0439 (4)\\Lab-Project\\\u041F\u0440\u043E\u0435\u043A\u0442 \u0413\u0418\u0422\\\u0421\u0430\u043F\u0435\u0440\\\u0421\u0430\u043F\u0435\u0440\\Program.cs",
+              "RelativeToolTip": "\u0421\u0430\u043F\u0435\u0440\\Program.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAuwEoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:12:17.042Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

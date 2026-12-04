@@ -1,0 +1,17 @@
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\bin\Debug\net8.0\Сапер.exe
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\bin\Debug\net8.0\Сапер.deps.json
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\bin\Debug\net8.0\Сапер.runtimeconfig.json
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\bin\Debug\net8.0\Сапер.runtimeconfig.dev.json
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\bin\Debug\net8.0\Сапер.dll
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\bin\Debug\net8.0\Сапер.pdb
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\obj\Debug\net8.0\Сапер.GeneratedMSBuildEditorConfig.editorconfig
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\obj\Debug\net8.0\Сапер.AssemblyInfoInputs.cache
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\obj\Debug\net8.0\Сапер.AssemblyInfo.cs
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\obj\Debug\net8.0\Сапер.csproj.CoreCompileInputs.cache
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\obj\Debug\net8.0\Сапер.sourcelink.json
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\obj\Debug\net8.0\Сапер.dll
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\obj\Debug\net8.0\refint\Сапер.dll
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\obj\Debug\net8.0\Сапер.pdb
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\obj\Debug\net8.0\Сапер.genruntimeconfig.cache
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\obj\Debug\net8.0\ref\Сапер.dll
+I:\c#\Контрольная связные списки зелёный (4)\Lab-Project\Проект ГИТ\Сапер\Сапер\obj\Debug\net8.0\Сапер.csproj.Up2Date
