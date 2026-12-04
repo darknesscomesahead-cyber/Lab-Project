@@ -27,10 +27,25 @@ class Minesweeper
             Console.WriteLine("\nВведите координаты клетки:");
 
             Console.Write("Строка: ");
-            int row = int.Parse(Console.ReadLine()) - 1;
+
+            if (!int.TryParse(Console.ReadLine(), out int row))
+            {
+                Console.WriteLine("Ошибка! Введите целое число.");
+                Console.ReadKey();
+                continue;
+            }
 
             Console.Write("Столбец: ");
-            int col = int.Parse(Console.ReadLine()) - 1;
+
+            if (!int.TryParse(Console.ReadLine(), out int col))
+            {
+                Console.WriteLine("Ошибка! Введите целое число.");
+                Console.ReadKey();
+                continue;
+            }
+
+            row--;
+            col--;
 
             if (row < 0 || row >= Size || col < 0 || col >= Size)
             {
