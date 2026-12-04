@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Mods\\git\\Lab-Project\\\u041F\u0440\u043E\u0435\u043A\u0442 \u0413\u0418\u0422\\\u0421\u0430\u043F\u0435\u0440\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C9F53D3F-2799-7C25-21A1-8FA19FEC3DE0}|\u0421\u0430\u043F\u0435\u0440\\\u0421\u0430\u043F\u0435\u0440.csproj|c:\\mods\\git\\lab-project\\\u043F\u0440\u043E\u0435\u043A\u0442 \u0433\u0438\u0442\\\u0441\u0430\u043F\u0435\u0440\\\u0441\u0430\u043F\u0435\u0440\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C9F53D3F-2799-7C25-21A1-8FA19FEC3DE0}|\u0421\u0430\u043F\u0435\u0440\\\u0421\u0430\u043F\u0435\u0440.csproj|solutionrelative:\u0441\u0430\u043F\u0435\u0440\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Mods\\git\\Lab-Project\\\u041F\u0440\u043E\u0435\u043A\u0442 \u0413\u0418\u0422\\\u0421\u0430\u043F\u0435\u0440\\\u0421\u0430\u043F\u0435\u0440\\Program.cs",
+              "RelativeDocumentMoniker": "\u0421\u0430\u043F\u0435\u0440\\Program.cs",
+              "ToolTip": "C:\\Mods\\git\\Lab-Project\\\u041F\u0440\u043E\u0435\u043A\u0442 \u0413\u0418\u0422\\\u0421\u0430\u043F\u0435\u0440\\\u0421\u0430\u043F\u0435\u0440\\Program.cs",
+              "RelativeToolTip": "\u0421\u0430\u043F\u0435\u0440\\Program.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAgwGMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T15:51:16.13Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

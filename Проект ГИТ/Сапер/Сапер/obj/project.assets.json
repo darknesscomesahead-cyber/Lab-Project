@@ -1,5 +1,5 @@
 {
-  "version": 4,
+  "version": 3,
   "targets": {
     "net8.0": {}
   },
@@ -8,23 +8,23 @@
     "net8.0": []
   },
   "packageFolders": {
-    "C:\\Users\\Рома\\.nuget\\packages\\": {},
-    "I:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\Koshak\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "I:\\c#\\Контрольная связные списки зелёный (4)\\Lab-Project\\Проект ГИТ\\Сапер\\Сапер\\Сапер.csproj",
+      "projectUniqueName": "C:\\Mods\\git\\Lab-Project\\Проект ГИТ\\Сапер\\Сапер\\Сапер.csproj",
       "projectName": "Сапер",
-      "projectPath": "I:\\c#\\Контрольная связные списки зелёный (4)\\Lab-Project\\Проект ГИТ\\Сапер\\Сапер\\Сапер.csproj",
-      "packagesPath": "C:\\Users\\Рома\\.nuget\\packages\\",
-      "outputPath": "I:\\c#\\Контрольная связные списки зелёный (4)\\Lab-Project\\Проект ГИТ\\Сапер\\Сапер\\obj\\",
+      "projectPath": "C:\\Mods\\git\\Lab-Project\\Проект ГИТ\\Сапер\\Сапер\\Сапер.csproj",
+      "packagesPath": "C:\\Users\\Koshak\\.nuget\\packages\\",
+      "outputPath": "C:\\Mods\\git\\Lab-Project\\Проект ГИТ\\Сапер\\Сапер\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
-        "I:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Рома\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Koshak\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -33,11 +33,11 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net8.0": {
-          "framework": "net8.0",
           "targetAlias": "net8.0",
           "projectReferences": {}
         }
@@ -52,11 +52,10 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "11.0.100"
+      "SdkAnalysisLevel": "9.0.300"
     },
     "frameworks": {
       "net8.0": {
-        "framework": "net8.0",
         "targetAlias": "net8.0",
         "imports": [
           "net461",
@@ -74,7 +73,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.321/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
